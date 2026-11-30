@@ -1,9 +1,18 @@
+#!/usr/bin/env python3
+"""The Funniest Deadline Excuse — writes one deadline excuse to entry.txt."""
+
 import os
-from pathlib import Path
 
-OUTPUT_DIR = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+EXCUSE = "My AI agent said it was done — it just forgot to mention the work wasn't."
 
-EXCUSE = "The work was done in 40 seconds. The other three days were me approving my AI agent's pull request."
 
-Path(OUTPUT_DIR).mkdir(parents=True, exist_ok=True)
-Path(OUTPUT_DIR, "entry.txt").write_text(EXCUSE, encoding="utf-8")
+def main() -> None:
+    output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    os.makedirs(output_dir, exist_ok=True)
+    path = os.path.join(output_dir, "entry.txt")
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(EXCUSE + "\n")
+
+
+if __name__ == "__main__":
+    main()

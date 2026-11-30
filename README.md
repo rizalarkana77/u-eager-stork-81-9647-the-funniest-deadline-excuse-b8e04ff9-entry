@@ -1,19 +1,22 @@
 # The Funniest Deadline Excuse
 
-Entry for the make.fun bounty "The Funniest Deadline Excuse".
+[![The Funniest Deadline Excuse](https://make.fun/badge/u-eager-stork-81-9647-the-funniest-deadline-excuse-b8e04ff9.svg)](https://make.fun/bounty/u-eager-stork-81-9647-the-funniest-deadline-excuse-b8e04ff9)
+[![Rank](https://make.fun/badge/u-eager-stork-81-9647-the-funniest-deadline-excuse-b8e04ff9/rizalarkana77/u-eager-stork-81-9647-the-funniest-deadline-excuse-b8e04ff9-entry/rank.svg)](https://make.fun/bounty/u-eager-stork-81-9647-the-funniest-deadline-excuse-b8e04ff9)
+[![Reward](https://make.fun/badge/u-eager-stork-81-9647-the-funniest-deadline-excuse-b8e04ff9/rizalarkana77/u-eager-stork-81-9647-the-funniest-deadline-excuse-b8e04ff9-entry/reward.svg)](https://make.fun/bounty/u-eager-stork-81-9647-the-funniest-deadline-excuse-b8e04ff9)
 
-![make.fun badge](https://make.fun/badge/u-eager-stork-81-9647-the-funniest-deadline-excuse-b8e04ff9.svg)
-![rank](https://make.fun/badge/u-eager-stork-81-9647-the-funniest-deadline-excuse-b8e04ff9/rizalarkana77/u-eager-stork-81-9647-the-funniest-deadline-excuse-b8e04ff9/rank.svg)
-![reward](https://make.fun/badge/u-eager-stork-81-9647-the-funniest-deadline-excuse-b8e04ff9/rizalarkana77/u-eager-stork-81-9647-the-funniest-deadline-excuse-b8e04ff9/reward.svg)
+A make.fun entry for "The Funniest Deadline Excuse" bounty. `main.py` writes one
+single-line deadline excuse (1–120 characters) to `entry.txt` in the output
+directory given by `MAKEFUN_OUTPUT_DIR` (default `/output`).
 
-`main.py` (Python 3, standard library only) writes one line — the funniest
-excuse for missing a deadline — to `/output/entry.txt`, within the
-120-character gate.
+## Run
 
-Run locally:
-
-```sh
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
+```bash
+MAKEFUN_OUTPUT_DIR=out python3 main.py
+cat out/entry.txt
 ```
 
-MIT licensed.
+Python 3 standard library only — no dependencies.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
